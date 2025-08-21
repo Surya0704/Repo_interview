@@ -48,7 +48,7 @@ def snake_ladder():
             
         elif(i == 2):
             dice_roll_hist_2[l] = roll
-            position_hist_2[l] = sum(dice_roll_hist_1) 
+            position_hist_2[l] = sum(dice_roll_hist_2) 
             if( position_hist_2[l] >= total):
                 win_status_2 = 1
                 print(f"Dice roll histry player 1 : {dice_roll_hist_1} , Position History : {position_hist_1} , Win Status: {win_status_1}")  
@@ -61,7 +61,7 @@ def snake_ladder():
             
         elif(i == 3):
             dice_roll_hist_3[m] = roll
-            position_hist_3[m] = sum(dice_roll_hist_1)
+            position_hist_3[m] = sum(dice_roll_hist_3)
             if(position_hist_3[m] >= total):
                 win_status_3 = 1
                 print(f"Dice roll histry player 1 : {dice_roll_hist_1} , Position History : {position_hist_1} , Win Status: {win_status_1}")  
@@ -74,7 +74,7 @@ def snake_ladder():
             
         elif(i == 4):
             dice_roll_hist_4[n] = roll
-            position_hist_4[n] = sum(dice_roll_hist_1)
+            position_hist_4[n] = sum(dice_roll_hist_4)
             if(position_hist_4[n] >= total):
                 win_status_4 = 1
                 print(f"Dice roll histry player 1 : {dice_roll_hist_1} , Position History : {position_hist_1} , Win Status: {win_status_1}")  
